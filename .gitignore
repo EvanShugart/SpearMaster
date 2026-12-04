@@ -1,0 +1,54 @@
+# This repo is code-only. The art, audio and other assets in the game are
+# third-party (Unity Asset Store and free online sources) and are not
+# redistributed here. Play the full game on itch.io instead (see README).
+
+# --- Third-party assets: never commit ---
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.psd
+*.aseprite
+*.tga
+*.bmp
+*.wav
+*.mp3
+*.ogg
+*.anim
+*.controller
+*.overrideController
+*.mat
+*.prefab
+*.unity
+*.asset
+*.ttf
+*.otf
+*.fbx
+*.unitypackage
+
+# Allow images made for this README (screenshots, gameplay GIFs)
+!docs/**
+
+# --- Builds and compiled code ---
+*.exe
+*.dll
+*.pdb
+*.zip
+[Bb]uild/
+[Bb]uilds/
+
+# --- Unity generated folders (if this ever becomes a full project again) ---
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.meta
+
+# --- OS / editor ---
+.DS_Store
+.vs/
+.vscode/
+.idea/
