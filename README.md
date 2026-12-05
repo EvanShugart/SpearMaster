@@ -1,4 +1,4 @@
-# Cave Game
+# Spear Master
 
 A 2D platformer made in Unity (C#). You explore cave levels, throw a spear at enemies, dodge saws and fire traps, collect rubies, and find the treasure in each level to complete the quest.
 
