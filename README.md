@@ -7,9 +7,9 @@ Play it on itch.io: https://evanshugart.itch.io/spear-master (plays in your brow
 
 ## Features
 
-- **Player controller**: responsive movement with jump buffering, variable jump height (release early for a short hop), custom gravity, and a mushroom power-up that boosts jumps
+- **Player controller**: responsive movement with jump buffering, variable jump height (release early for a short hop), and a mushroom platforms that boosts jumps
 - **Spear**: a throwable spear with a cooldown. It kills enemies on hit, sticks into walls and solidifies, and clangs off metal surfaces
-- **Hazards and enemies**: patrolling slimes, saws and fire burners
+- **Hazards and enemies**: slimes, saws and fire burners
 - **Game state**: a persistent `GameManager` singleton tracks lives, health, invincibility frames, rubies and per-level completion
 - **World map**: a node-based level select (`IconMove`) that tracks which level treasures you've found and locks progress until requirements are met, and remembers the last area you chose
 - **Audio**: a persistent `SoundManager` singleton that switches music per scene, with a volume slider for each song
