@@ -53,7 +53,30 @@ public class SoundManager : MonoBehaviour
 
 	public AudioClip Heal;
 
+	// Volume for each song (0 = silent, 1 = full). 0.2 matches the old single music volume.
+	// Changing these during Play mode updates the current song right away, so you can tune by ear.
+	[Header("Music Volume")]
+	[Range(0f, 1f)] public float titleVolume = 0.2f;
+
+	[Range(0f, 1f)] public float overWorldVolume = 0.2f;
+
+	[Range(0f, 1f)] public float level1Volume = 0.2f;
+
+	[Range(0f, 1f)] public float level2Volume = 0.2f;
+
+	[Range(0f, 1f)] public float level3Volume = 0.2f;
+
+	[Range(0f, 1f)] public float level4Volume = 0.2f;
+
+	[Range(0f, 1f)] public float level5Volume = 0.2f;
+
+	[Range(0f, 1f)] public float secretVolume = 0.2f;
+
+	[Range(0f, 1f)] public float gameOverVolume = 0.2f;
+
 	private AudioClip currentSong;
+
+	private string currentSceneName;
 
 	private void Awake()
 	{
@@ -103,11 +126,49 @@ public class SoundManager : MonoBehaviour
 			audioClip = GameOver;
 			break;
 		}
+		currentSceneName = scene.name;
+		musicSource.volume = GetMusicVolume(scene.name);
 		if (audioClip != currentSong)
 		{
 			currentSong = audioClip;
 			musicSource.clip = currentSong;
 			musicSource.Play();
+		}
+	}
+
+	private float GetMusicVolume(string sceneName)
+	{
+		switch (sceneName)
+		{
+		case "CircleSelect":
+			return overWorldVolume;
+		case "TitleScreen":
+			return titleVolume;
+		case "Level1":
+			return level1Volume;
+		case "Level2":
+			return level2Volume;
+		case "level3":
+			return level3Volume;
+		case "Level4":
+			return level4Volume;
+		case "Level5":
+			return level5Volume;
+		case "Secret":
+			return secretVolume;
+		case "GameOver":
+			return gameOverVolume;
+		default:
+			return musicSource.volume;
+		}
+	}
+
+	// Runs when a value changes in the Inspector: apply the slider live while playing.
+	private void OnValidate()
+	{
+		if (Application.isPlaying && musicSource != null && currentSceneName != null)
+		{
+			musicSource.volume = GetMusicVolume(currentSceneName);
 		}
 	}
 
