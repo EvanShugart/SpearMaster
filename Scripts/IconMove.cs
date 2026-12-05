@@ -16,7 +16,9 @@ public class IconMove : MonoBehaviour
 
 	public string[] sceneNames;
 
-	private int currentNode;
+	// Static so it survives scene changes: the map reopens on the last area the player chose.
+	// This is the area's position on the map (0 = Area 1), not its scene name.
+	private static int currentNode;
 
 	public TMP_Text LevelName;
 
@@ -65,6 +67,13 @@ public class IconMove : MonoBehaviour
 		else if (wNotifier != null)
 		{
 			wNotifier.SetActive(value: false);
+		}
+		// Go back to Area 1 if the remembered area isn't reachable anymore,
+		// e.g. progress was reset, so the player can't land on (and enter) a locked area.
+		int[] levelsDone = (GameManager.instance != null) ? GameManager.instance.levelsComplete : null;
+		if (currentNode < 0 || currentNode >= pins.Length || (currentNode > 0 && (levelsDone == null || levelsDone[currentNode - 1] != 1)))
+		{
+			currentNode = 0;
 		}
 		transform.position = pins[currentNode].position;
 		DisplayText(currentNode);

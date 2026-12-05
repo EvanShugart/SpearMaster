@@ -2,7 +2,7 @@
 
 A 2D platformer made in Unity (C#). You explore cave levels, throw a spear at enemies, dodge saws and fire traps, collect rubies, and find the treasure in each level to complete the quest.
 
-**▶ Play it on itch.io:** [ITCH_IO_LINK_HERE](ITCH_IO_LINK_HERE) (Windows)
+**▶ Play it on itch.io:** [ITCH_IO_LINK_HERE](ITCH_IO_LINK_HERE) (plays in your browser)
 
 <!-- Add a gameplay GIF here, e.g.: ![Gameplay](docs/gameplay.gif) -->
 
@@ -12,8 +12,8 @@ A 2D platformer made in Unity (C#). You explore cave levels, throw a spear at en
 - **Spear**: a throwable spear with a cooldown. It kills enemies on hit, sticks into walls and solidifies, and clangs off metal surfaces
 - **Hazards and enemies**: patrolling slimes, saws and fire burners
 - **Game state**: a persistent `GameManager` singleton tracks lives, health, invincibility frames, rubies and per-level completion
-- **World map**: a node-based level select (`IconMove`) that tracks which level treasures you've found and locks progress until requirements are met
-- **Audio**: a central `SoundManager` singleton for all sound effects
+- **World map**: a node-based level select (`IconMove`) that tracks which level treasures you've found and locks progress until requirements are met, and remembers the last area you chose
+- **Audio**: a persistent `SoundManager` singleton that switches music per scene, with a volume slider for each song
 - **Tools used**: Unity 2D (Tilemap, Sprite Animation), Cinemachine, TextMeshPro
 
 ## Project structure
@@ -40,4 +40,6 @@ The original Unity project was lost. The scripts here were **recovered by decomp
 
 ## Credits
 
-All code is my own. The sprites, animations, sounds, and other art are third-party assets (free assets from the Unity Asset Store and other sources). They are **not my work and are not included in this repository**. They appear only in the playable build.
+All code and music are my own. Sound effects are by [Kenney](https://kenney.nl) (CC0). The world map was built in the Super Mario Bros. X (SMBX) level editor.
+
+The sprites, animations, and other art are third-party assets from free asset packs and other sources. They are **not my work and are not included in this repository**. They appear only in the playable build.
