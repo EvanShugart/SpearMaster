@@ -2,9 +2,8 @@
 
 A 2D platformer made in Unity (C#). You explore cave levels, throw a spear at enemies, dodge saws and fire traps, collect rubies, and find the treasure in each level to complete the quest.
 
-**▶ Play it on itch.io:** [ITCH_IO_LINK_HERE](ITCH_IO_LINK_HERE) (plays in your browser)
+Play it on itch.io: https://evanshugart.itch.io/spear-master (plays in your browser)
 
-<!-- Add a gameplay GIF here, e.g.: ![Gameplay](docs/gameplay.gif) -->
 
 ## Features
 
@@ -33,13 +32,13 @@ A 2D platformer made in Unity (C#). You explore cave levels, throw a spear at en
 
 ## About this repo
 
-The original Unity project was lost. The scripts here were **recovered by decompiling my own Windows build** (Mono `Assembly-CSharp.dll`) with ILSpy, then cleaned up. Because of that:
+I unfortunately lost the unity project for this game. The scripts here were recovered by decompiling my own Windows build with ILSpy, then cleaned up. Because of that:
 
 - Code comments and some local variable names from the original source are missing.
-- This repo contains **only the C# scripts I wrote**, so it can't be opened as a complete Unity project.
+- This repo contains only the C# scripts I wrote, so it can't be opened as a complete Unity project. Mainly because it contains third-party art and assets that I don't have the rights to redistribute. You can play the complete game on itch.io.
 
 ## Credits
 
 All code and music are my own. Sound effects are by [Kenney](https://kenney.nl) (CC0). The world map was built in the Super Mario Bros. X (SMBX) level editor.
 
-The sprites, animations, and other art are third-party assets from free asset packs and other sources. They are **not my work and are not included in this repository**. They appear only in the playable build.
+The sprites, animations, and other art are third-party assets from free asset packs and other sources. They are not my work and are not included in this repository. They appear only in the playable build.
